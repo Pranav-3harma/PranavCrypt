@@ -192,5 +192,3 @@ This project is for educational purposes. Please use responsibly and in accordan
 This is an educational project. Feel free to learn from the code and implement similar features in your own projects.
 
 ---
-
-**Built with ❤️ using Flask and modern cryptography**
